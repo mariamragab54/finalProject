@@ -1,0 +1,418 @@
+
+/*   navbar  and   footer    */
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f9ff; 
+  color: #333;
+  padding-top: 50px;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: bold; 
+}
+
+.navbar {
+  position: fixed;
+  top:0;
+  z-index: 1000;
+  width: 100%;
+}
+.navbar .nav-link {
+  color: white !important;
+  margin-left: 15px;
+}
+.navbar .nav-link:hover {
+  color: orangered !important; 
+}
+
+.footer {
+  color: white;
+  padding: 40px 20px;
+  background: linear-gradient(to top, #0077b6, rgb(133, 218, 251));
+   box-shadow: 1px 1px 50px rgb(28, 184, 245); 
+   border: none;
+}
+
+.footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-brand .logo {
+  font-size: 30px;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.footer-brand p {
+  line-height: 1.6;
+  color: white;
+}
+
+.service{
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+  padding: 5px 0;
+}
+.service:hover{
+  color:orangered;
+}
+
+.footer-social .circle {
+  width: 35px;
+  height: 35px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color:transparent;
+  font-size: 30px;
+  text-decoration: none;
+  border-radius: 50%;
+  margin-right: 8px;
+  padding: 20px;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.footer-social .circle:hover {
+  background-color: white;
+  color: rgb(107, 101, 101);
+  transform: translateY(-3px);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #e0e0e0;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-social {
+    margin-top: 15px;
+  }
+}
+
+
+/*    index.css      */
+
+.hero {
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+.hero a{
+  background-color: rgb(244, 108, 5);
+  color: white;
+  transition: 0.3s;
+  border-radius:10px;
+}
+.hero a:hover{
+  background: rgb(226, 114, 2);
+  transform: translateY(-3px);
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+}
+
+.contact-section h4{
+  font-size: 30px;
+  color: #f0f9ff; 
+  background:linear-gradient(to bottom, #0077b6, rgb(28, 184, 245));
+  border-radius: 50%;
+  padding: 5px;
+  transition: 0.3s;
+}
+
+.contact-section h4:hover {
+  transform: rotateY(180deg);
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+}
+
+h6{
+font-size: 20px;
+font-weight: 700;
+}
+label , h6{
+   color:  #546b82;
+}
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1000px;
+  margin: 50px auto;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.contact-info{
+    flex: 1;
+    min-width: 250px;
+    padding-top:20px;
+}
+.contact-info h2 {
+  font-size: 28px;
+  color:rgb(24, 23, 23);
+  padding: 10px 0;
+}
+.contact-info p {
+  color:grey;
+  line-height: 1.6;
+  padding:0;
+}
+.info-item {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+.info-item div{
+ margin-left: 10px;
+}
+
+.contact-form {
+  flex:1;
+  min-width: 300px;
+  background-color:#f0f9ff;
+  padding: 20px;
+  transition: 0.3s;
+  border-radius: 8px;
+}
+.contact-form:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(24, 179, 235, 0.2);
+}
+.contact-form form {
+  width: 100%;
+  padding: 30px;
+}
+.contact-form label {
+  display: block;
+  margin: 10px 0;
+  font-weight: bold;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 0.1px solid rgb(223, 219, 219);
+  font-size: 14px;
+  transition: 0.3s;
+}
+.contact-form input:hover,
+.contact-form textarea:hover{
+  transform: translateY(-3px);
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+}
+input:focus,
+textarea:focus{
+ outline:2px solid rgba(103, 177, 231, 0.2);
+}
+.contact-form textarea {
+  height: 100px;
+}
+.contact-form button {
+  background-color: rgb(69, 101, 205);
+  width:100%;
+  color: white;
+  text-align: start;
+  padding: 12px;
+  padding-left: 30px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact-form button:hover {
+  background-color: rgb(57, 80, 157);
+  box-shadow: 0 4px 12px rgba(24, 179, 235, 0.2);
+  transform: translateY(-2px);  
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+}
+
+
+.newsletter-section {
+  text-align: center;
+  padding: 50px 20px;
+  margin: 60px auto;
+  max-width: 700px;
+  background: linear-gradient(to right, #0077b6, #00b4d8);
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+.newsletter-section:hover{
+  transform: translateY(-5px);
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+}
+
+.newsletter-section h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.newsletter-section p {
+  font-size: 16px;
+  margin-bottom: 25px;
+  color: #f0f0f0;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.newsletter-form input {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  width: 65%;
+  font-size: 15px;
+  transition: 0.3s;
+}
+.newsletter-form input:hover{
+  transform: translateY(-3px);
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+}
+
+.newsletter-form button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: rgb(244, 108, 5);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newsletter-form button:hover {
+  background: rgb(226, 114, 2);
+  transform: translateY(-3px);
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+}
+
+
+/*  products.css  */
+
+#productSearch{
+  transition: 0.3s;
+  border:none;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+#productSearch:hover{
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+  transform: translateY(-3px);
+  border:none;
+}
+
+.card {
+  border-radius: 12px;
+  transition:0.2s;
+  background-color: aliceblue;
+  border: none;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(24, 179, 235, 0.2);
+}
+
+
+/*  addproducts.css   */
+
+.add{
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  background: rgb(244, 108, 5);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 10px;
+}
+.add:hover{
+  background: rgb(226, 114, 2);
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+}
+
+.form-control{
+  transition: 0.3s;
+  border-radius: 10px;
+  padding:10px;
+}
+
+.form-control:hover{
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+  transform: translateY(-3px);
+}
+
+
+
+/*       cart.css        */
+
+.paynow{
+  transition: 0.3s;
+  border-radius: 10px;
+}
+.paynow:hover{
+  color: white;
+  transform: translateY(-3px);
+  background: rgb(226, 114, 2);
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+}
+
+.payment{
+  transition: 0.3s;
+}
+.payment:hover{
+  transform: rotateY(180deg);
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+}
+.container-needhelp p{
+  color:rgb(77, 80, 86);
+  font-weight: 700;
+  font-size: 15px;
+}
+.needhelp{
+  transition: 0.3s;
+}
+.needhelp:hover{
+  color: white;
+  transform: translateY(-3px);
+  background: rgb(226, 114, 2);
+  box-shadow: 2px 2px 20px rgb(81, 209, 226);
+}
